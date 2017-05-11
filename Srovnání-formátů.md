@@ -27,3 +27,16 @@ Lze vytvořit za předpokladu, že bude specifikovaná nepovinná položka [*www
 
 ### agency_email ✓
 Situace je podobná jako s agency_fare_url. Pokud se v datech bude nacházet položka [*E-mail*](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5) lze jí vytvořit jinak to není možné.
+
+## Stops
+Obsahuje informace o zastávkách.
+
+### stop_id
+Unikátní identifikátor zastávky
+
+### stop_name
+Vzniká spojením Název obce + část obce + bližší místo dle [dokumentace](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=3)
+
+### Poziční parametry stop_lon a stop_lat
+Je nutné vytáhnout z alternativních zdrojů dat jako je například: http://wiki.openstreetmap.org/wiki/Cs:Tag:highway%3Dbus_stop
+
