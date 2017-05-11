@@ -1,1 +1,1 @@
-Welcome to the jdf2gtfs wiki!
+Vítejte na wiki projektu jdf2gtfs. Podívejte se na [informace o projektu](https://github.com/Hnatekmar/jdf2gtfs/wiki/Popis-projektu) nebo ponořte do [plánu projektu](https://github.com/Hnatekmar/jdf2gtfs/wiki/Plan-projektu). 
