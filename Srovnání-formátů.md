@@ -22,8 +22,8 @@ ISO 639-1 reprezentující jazyk dopravce. Opět lze nahradit konstantou **cs**.
 ### agency_phone ✓
 JDF nabízí čísel hned [několik](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5) a z dokumentace GTFS není přímo jasné, které je možné použít. Proto bude použita položka *Telefon sídla*, která je povinná.
 
-### agency_fare_url
+### agency_fare_url ✓
 Lze vytvořit za předpokladu, že bude specifikovaná nepovinná položka [*www*](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5).
 
-### agency_email
+### agency_email ✓
 Situace je podobná jako s agency_fare_url. Pokud se v datech bude nacházet položka [*E-mail*](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5) lze jí vytvořit jinak to není možné.
