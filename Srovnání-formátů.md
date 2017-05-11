@@ -1,0 +1,29 @@
+# Srovnání formátů
+Nejdříve je nutné určit, jaká data je potřeba z JDF extrahovat a zda vůbec nabízí všechny položky, které požaduje GTFS. Za tímto účelem byla vytvořena tato stránka na které se nachází přehled požadovaných dat GTFS a jejích dostupnost či nedostupnost v JDF.
+
+## 
+Formát GTFS se skládá z textových souborů ve formátu csv. Níže jsou uvedeny jejích názvy s položkami, které vyžadují. Pokud je položka povinná a neexistuje k ní ekvivalent v JDF je uvedená s možností její náhrady. Pokud je nepovinná a není pro ní možnost náhrady, tak je vynechána v opačném případě je také uvedena.
+
+## Agency
+V souboru agency se nachází popis jednotlivých dopravců.
+
+### agency_id ✓
+Unikátní id dopravce lze jej získat v souboru dopravci položka [*IČ*](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5).
+
+### agency_name ✓
+Jméno dopravce lze jej získat v souboru dopravci položka [*Obchodní jméno*](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5).
+
+### agency_timezone ✓
+Časová zona dopravce v tomto případě to bude konstanta **Europe/Prague**. Předpokládá se, že se JDF používá pouze na území ČR v případě, že by se toto změnilo bude třeba udělat úpravu.
+
+### agency_lang ✓
+ISO 639-1 reprezentující jazyk dopravce. Opět lze nahradit konstantou **cs**.
+
+### agency_phone ✓
+JDF nabízí čísel hned [několik](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5) a z dokumentace GTFS není přímo jasné, které je možné použít. Proto bude použita položka *Telefon sídla*, která je povinná.
+
+### agency_fare_url
+Lze vytvořit za předpokladu, že bude specifikovaná nepovinná položka [*www*](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5).
+
+### agency_email
+Situace je podobná jako s agency_fare_url. Pokud se v datech bude nacházet položka [*E-mail*](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5) lze jí vytvořit jinak to není možné.
