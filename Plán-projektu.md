@@ -1,0 +1,1 @@
+Projekt se bude skládat ze dvou části, knihovny, kterou bude možné použít i v jiných projektech a jednoduché cli aplikace, která jí bude využívat k samotnému převodu.
