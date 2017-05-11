@@ -38,5 +38,5 @@ Unikátní identifikátor zastávky
 Vzniká spojením Název obce + část obce + bližší místo dle [dokumentace](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=3)
 
 ### Poziční parametry stop_lon a stop_lat ✓
-Je nutné vytáhnout z alternativních zdrojů dat jako je například: http://wiki.openstreetmap.org/wiki/Cs:Tag:highway%3Dbus_stop
+Je nutné vytáhnout z alternativních zdrojů dat jako je například projekt [open street map](http://wiki.openstreetmap.org/wiki/Cs:Tag:highway%3Dbus_stop)
 
