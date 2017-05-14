@@ -18,6 +18,7 @@ Aplikace může být rozšířitelná s pomocí různých parametrů z příkazo
 
 ## Návratové kódy
 V případě neopravitelné chyby aplikace skončí s příslušným chybovým kódem (a výpisem na stderr).
+
 | Chybový kód | Význam                            |
 |-------------|-----------------------------------|
 | 0           | OK                                |
