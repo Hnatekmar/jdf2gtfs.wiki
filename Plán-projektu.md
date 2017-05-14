@@ -19,6 +19,7 @@ Aplikace může být rozšířitelná s pomocí různých parametrů z příkazo
 ## Návratové kódy
 V případě neopravitelné chyby aplikace skončí s příslušným chybovým kódem (a výpisem na stderr).
 | Chybový kód | Význam                            |
+|-------------|-----------------------------------|
 | 0           | OK                                |
 | 1           | Nelze stáhnout data z ftp serveru |
 | 2           | Nelze otevřít souboru             |
