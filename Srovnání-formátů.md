@@ -59,3 +59,6 @@ Zde se dosadí id z tabulky [Zasspoje](https://www.chaps.cz/files/cis/jdf-1.10.p
 
 ### service_id
 Spojuje cestu s kalendářem. Kalendář obsahuje informace o tom, zda spoj jezdí v určitý den a pokud ano v jakém časovém rozsahu. Tyto údaje (a mnohem víc) je potřeba vyčíst z tabulky caskody a zapsat jí před vytvořením tohoto záznamu.
+
+### trip_id
+Unikátní id přiřazené tomuto záznamu
