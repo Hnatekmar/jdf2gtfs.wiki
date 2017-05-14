@@ -52,13 +52,17 @@ Jelikož [Linky](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5) obsahují p
 V tomto případě to bude konstanta **3** (autobus)
 
 ## Trips
-Reprezentuje cestu linky spojením routes a calendar 
+Reprezentuje cestu linky spojením routes, calendar 
 
 ### route_id
-Zde se dosadí id z tabulky [Zasspoje](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=7)
+Zde se dosadí id z tabulky [zasspoje](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=7)
 
 ### service_id
 Spojuje cestu s kalendářem. Kalendář obsahuje informace o tom, zda spoj jezdí v určitý den a pokud ano v jakém časovém rozsahu. Tyto údaje (a mnohem víc) je potřeba vyčíst z tabulky caskody a zapsat jí před vytvořením tohoto záznamu.
 
 ### trip_id
-Unikátní id přiřazené tomuto záznamu
+Unikátní id přiřazené tomuto záznamu (je nutné jej generovat, jelikož nevychází z existující tabulky).
+
+## Stop_times
+Uchovává si údaje o dojezdech jednotlivých dopravních prostředků. Bude jí potřeba vygenerovat spojením dat z 
+
