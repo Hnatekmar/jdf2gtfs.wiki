@@ -1,7 +1,6 @@
 # Srovnání formátů
 Nejdříve je nutné určit, jaká data je potřeba z JDF extrahovat a zda vůbec nabízí všechny položky, které požaduje GTFS. Za tímto účelem byla vytvořena tato stránka na které se nachází přehled požadovaných dat GTFS a jejích dostupnost či nedostupnost v JDF.
 
-## 
 Formát GTFS se skládá z textových souborů ve formátu csv. Níže jsou uvedeny jejích názvy s položkami, které vyžadují. Pokud je položka povinná a neexistuje k ní ekvivalent v JDF je uvedená s možností její náhrady. Pokud je nepovinná a není pro ní možnost náhrady, tak je vynechána v opačném případě je také uvedena.
 
 ## Agency
