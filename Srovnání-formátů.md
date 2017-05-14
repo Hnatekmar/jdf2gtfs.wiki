@@ -48,3 +48,9 @@ Lze dosadit číslo spoje z tabulky [Linky](https://www.chaps.cz/files/cis/jdf-1
 
 ### route_short_name a route_long_name
 Jelikož [Linky](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5) obsahují pouze jeden název je třeba specifikovat pouze *route_short_name* (dle [dokumentace](https://developers.google.com/transit/gtfs/reference/routes-file)) do kterého dosadíme hodnotu *Název linky*
+
+### route_type
+V tomto případě to bude konstantní 3 (autobus)
+
+## Trips
+Reprezentuje cestu linky spojením routes a calendar
