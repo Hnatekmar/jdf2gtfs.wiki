@@ -40,3 +40,11 @@ Vzniká spojením *Název obce* + *část obce* + *bližší místo* dle [dokume
 ### Poziční parametry stop_lon a stop_lat ✓
 Je nutné vytáhnout z alternativních zdrojů dat jako je například projekt [open street map](http://wiki.openstreetmap.org/wiki/Cs:Tag:highway%3Dbus_stop)
 
+## Routes
+Obsahuje informace o jednotlivých linkách
+
+### route_id
+Lze dosadit číslo spoje z tabulky [Linky](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5)
+
+### route_short_name a route_long_name
+Jelikož [Linky](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5) obsahují pouze jeden název je třeba specifikovat pouze *route_short_name* (dle [dokumentace](https://developers.google.com/transit/gtfs/reference/routes-file)) do kterého dosadíme hodnotu *Název linky*
