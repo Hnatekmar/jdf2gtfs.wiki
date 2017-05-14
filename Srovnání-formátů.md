@@ -49,7 +49,13 @@ Lze dosadit číslo spoje z tabulky [Linky](https://www.chaps.cz/files/cis/jdf-1
 Jelikož [Linky](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5) obsahují pouze jeden název je třeba specifikovat pouze *route_short_name* (dle [dokumentace](https://developers.google.com/transit/gtfs/reference/routes-file)) do kterého dosadíme hodnotu *Název linky*
 
 ### route_type
-V tomto případě to bude konstanta 3 (autobus)
+V tomto případě to bude konstanta **3** (autobus)
 
 ## Trips
-Reprezentuje cestu linky spojením routes a calendar
+Reprezentuje cestu linky spojením routes a calendar 
+
+### route_id
+Zde se dosadí id z tabulky [Zasspoje](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=7)
+
+### service_id
+Spojuje cestu s kalendářem. Kalendář obsahuje informace o tom, zda spoj jezdí v určitý den a pokud ano v jakém časovém rozsahu. Tyto údaje (a mnohem víc) je potřeba vyčíst z tabulky caskody a zapsat jí před vytvořením tohoto záznamu.
