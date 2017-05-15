@@ -42,27 +42,39 @@ Je nutné vytáhnout z alternativních zdrojů dat jako je například projekt [
 ## Routes
 Obsahuje informace o jednotlivých linkách
 
-### route_id
+### route_id ✓
 Lze dosadit číslo spoje z tabulky [Linky](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5)
 
-### route_short_name a route_long_name
+### route_short_name a route_long_name ✓
 Jelikož [Linky](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=5) obsahují pouze jeden název je třeba specifikovat pouze *route_short_name* (dle [dokumentace](https://developers.google.com/transit/gtfs/reference/routes-file)) do kterého dosadíme hodnotu *Název linky*
 
-### route_type
+### route_type ✓
 V tomto případě to bude konstanta **3** (autobus)
 
-## Trips
+## Trips ✓
 Reprezentuje cestu linky spojením routes, calendar 
 
-### route_id
+### route_id ✓
 Zde se dosadí id z tabulky [zasspoje](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=7)
 
-### service_id
+### service_id ✓
 Spojuje cestu s kalendářem. Kalendář obsahuje informace o tom, zda spoj jezdí v určitý den a pokud ano v jakém časovém rozsahu. Tyto údaje (a mnohem víc) je potřeba vyčíst z tabulky caskody a zapsat jí před vytvořením tohoto záznamu.
 
-### trip_id
+### trip_id ✓
 Unikátní id přiřazené tomuto záznamu (je nutné jej generovat, jelikož nevychází z existující tabulky).
 
 ## Stop_times
-Uchovává si údaje o dojezdech jednotlivých dopravních prostředků. Bude jí potřeba vygenerovat spojením dat z 
+Uchovává si údaje o dojezdech jednotlivých dopravních prostředků. Bude jí potřeba vygenerovat s pomocí tabulky [zasspoje](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=7).
+
+### arrival_time a departure_time ✓
+V případě nepřítomnosti času příjezdu lze použít stejný časový údaj, jako čas odjezdu.
+
+### stop_id
+Id zastávky (políčko [Číslo zastávky](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=7))
+
+### stop_sequence
+Pořadí ve které se zastávka nachází. Teoreticky jí lze dopočítat z času dojezdu JDF jí totiž neuvádí.
+
+### trip_id
+Číslo cesty, které bylo vygenerováno.
 
