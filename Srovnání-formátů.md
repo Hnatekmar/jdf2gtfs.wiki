@@ -69,12 +69,12 @@ Uchovává si údaje o dojezdech jednotlivých dopravních prostředků. Bude j�
 ### arrival_time a departure_time ✓
 V případě nepřítomnosti času příjezdu lze použít stejný časový údaj, jako čas odjezdu.
 
-### stop_id
+### stop_id ✓
 Id zastávky (políčko [Číslo zastávky](https://www.chaps.cz/files/cis/jdf-1.10.pdf#page=7))
 
-### stop_sequence
+### stop_sequence ✓
 Pořadí ve které se zastávka nachází. Teoreticky jí lze dopočítat z času dojezdu JDF jí totiž neuvádí.
 
-### trip_id
+### trip_id ✓
 Číslo cesty, které bylo vygenerováno.
 
